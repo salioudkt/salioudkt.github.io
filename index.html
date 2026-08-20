@@ -172,7 +172,7 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:40px 60p
   <div class="status-badge"><span class="status-dot"></span>Disponible — Open to opportunities</div>
   <div class="hero-tag">Cybersécurité & Réseaux</div>
   <h1 class="hero-name glitch" data-text="Serigne Saliou Diakhaté">Serigne<br><span>Saliou</span><br>Diakhaté</h1>
-  <p class="hero-title">Assistant Digital & Technique | BTS Cybersécurité</p>
+  <p class="hero-title">Assistant Digital & Technique | Licence en reseaux informatiques | BTS Cybersécurité </p>
   <p class="hero-slogan">Sécuriser, optimiser et connecter les systèmes de demain</p>
   <div class="hero-cta">
     <a href="#projects" class="btn btn-primary">▶ Voir mes projets</a>
@@ -271,12 +271,12 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:40px 60p
         <a href="https://www.linkedin.com/in/saliou-it-diakh%C3%A9-08a92632b" target="_blank" class="contact-link"><div class="contact-link-icon" style="font-size:13px;font-weight:700">in</div><div class="contact-link-info"><div class="contact-link-label">LINKEDIN</div><div class="contact-link-value">saliou-it-diakhaté</div></div><span class="contact-link-arrow">→</span></a>
         <a href="https://github.com/salioudkt" target="_blank" class="contact-link"><div class="contact-link-icon">⌥</div><div class="contact-link-info"><div class="contact-link-label">GITHUB</div><div class="contact-link-value">github.com/salioudkt</div></div><span class="contact-link-arrow">→</span></a>
       </div>
-      <div class="contact-form reveal">
-        <label>NOM</label><input type="text" placeholder="Votre nom">
-        <label>EMAIL</label><input type="email" placeholder="votre@email.com">
-        <label>MESSAGE</label><textarea placeholder="Décrivez votre projet ou opportunité..."></textarea>
-        <button class="btn btn-primary" style="width:100%;justify-content:center;cursor:none;border:none">Envoyer le message ↗</button>
-      </div>
+      <form class="contact-form reveal" action="https://formspree.io/f/xrpzjbwb" method="POST">
+        <label>NOM</label><input type="text" name="name" placeholder="Votre nom" required>
+        <label>EMAIL</label><input type="email" name="email" placeholder="votre@email.com" required>
+        <label>MESSAGE</label><textarea name="message" placeholder="Décrivez votre projet ou opportunité..." required></textarea>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;cursor:none;border:none">Envoyer le message ↗</button>
+      </form>
     </div>
   </div>
 </section>
